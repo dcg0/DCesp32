@@ -25,6 +25,9 @@ jobs:
               compile(path.read_text(encoding='utf-8'), str(path), 'exec')
           PY
 
+      - name: Check for committed credentials
+        run: python3 trabajo-0.7.0-remaster/herramientas/verificar_secretos.py
+
       - name: Set up Node.js
         uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
         with:
