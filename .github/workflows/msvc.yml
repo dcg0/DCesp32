@@ -8,13 +8,10 @@
 
 name: Microsoft C++ Code Analysis
 
+# El repositorio es un proyecto Arduino/PlatformIO (trabajo-0.7.0-remaster/ESP32-OBDC2),
+# sin CMakeLists.txt, por lo que este analisis C++ de MSVC no aplica. Se deja solo manual.
 on:
-  push:
-    branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
-  schedule:
-    - cron: '40 17 * * 2'
+  workflow_dispatch:
 
 env:
   # Path to the CMake build directory.
