@@ -72,3 +72,4 @@ El ZIP original señala que el proyecto base `ESP32-OBD2-Gauge` de VaAndCob tien
     ├── imagenes/                      # Identidad visual del proyecto
     └── docs/                          # Guías, pruebas y notas de versión
 ```
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
